@@ -1,0 +1,5 @@
+Bounty: The 3-Ingredient Home Recipe That Tastes Expensive (make.fun).
+Write ONE line, at most 160 characters: a 3-ingredient home recipe.
+Name the three cheap ingredients and the one small trick.
+Make it taste like an expensive restaurant; specific and cookable.
+main.py writes the line to entry.txt in $MAKEFUN_OUTPUT_DIR.
